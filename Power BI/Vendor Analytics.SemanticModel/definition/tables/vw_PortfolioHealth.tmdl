@@ -7,13 +7,15 @@ table vw_PortfolioHealth
 
 		formatStringDefinition =
 				VAR v = ABS ( SELECTEDMEASURE () )
-				RETURN
+				VAR t =
 				    SWITCH (
 				        TRUE (),
-				        v >= 1000000, "\$#,0.00,,""M""",
-				        v >= 100000, "\$#,0.0,""K""",
-				        "\$#,0"
+				        v >= 1000000, """$" & FORMAT ( v / 1000000, "0.00", "en-US" ) & "M""",
+				        v >= 1000, """$" & FORMAT ( v / 1000, "0.0", "en-US" ) & "K""",
+				        """$" & FORMAT ( v, "0", "en-US" ) & """"
 				    )
+				RETURN
+				    t & ";-" & t
 
 	/// Gross profit at SKU level. Dynamic format ($K/$M) keeps totals readable whatever the model culture.
 	measure 'SKU Gross Profit' = SUM ( vw_PortfolioHealth[GrossProfit] )
@@ -21,13 +23,15 @@ table vw_PortfolioHealth
 
 		formatStringDefinition =
 				VAR v = ABS ( SELECTEDMEASURE () )
-				RETURN
+				VAR t =
 				    SWITCH (
 				        TRUE (),
-				        v >= 1000000, "\$#,0.00,,""M""",
-				        v >= 100000, "\$#,0.0,""K""",
-				        "\$#,0"
+				        v >= 1000000, """$" & FORMAT ( v / 1000000, "0.00", "en-US" ) & "M""",
+				        v >= 1000, """$" & FORMAT ( v / 1000, "0.0", "en-US" ) & "K""",
+				        """$" & FORMAT ( v, "0", "en-US" ) & """"
 				    )
+				RETURN
+				    t & ";-" & t
 
 	column VendorName
 		dataType: string
