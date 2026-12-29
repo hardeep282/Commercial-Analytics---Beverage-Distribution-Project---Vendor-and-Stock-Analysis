@@ -132,7 +132,7 @@ print("TOP 10 BY CONTROLLABLE LEAKAGE\n" + leakage_data)
 # ---------------------------------------------------------------
 # 4. Ask Claude for an evidence-based summary
 # ---------------------------------------------------------------
-system_prompt = """You are a commercial analyst writing for the management team of a beverage distributor.
+system_prompt = """You are a commercial analyst writing for the management team of a drinks retail chain.
 
 Rules:
 1. Use only the figures in the data provided. Do not invent numbers, benchmarks, time periods, or facts about vendors, brands or markets.

@@ -74,7 +74,7 @@ def fact_sheet(k: dict, play_list: list, diagnosis: dict, gate_results: list) ->
     return "\n".join(lines)
 
 
-SYSTEM_PROMPT = """You write a one-page monthly memo for the board of a beverage distributor.
+SYSTEM_PROMPT = """You write a one-page monthly memo for the board of a drinks retail chain.
 
 Rules, all of them strict:
 1. Use ONLY the facts in the fact sheet. Never use outside knowledge about these vendors.
