@@ -35,7 +35,7 @@ The data has purchases and sales for 2024, but no opening or closing stock count
 | `StockTurnover` | Bottles sold ÷ bottles bought (sell-through) | Inventory turnover, which needs average stock |
 | `Dead Stock Risk` | Sold fewer bottles than were bought in 2024 | Dead stock. 6,334 SKUs (60.4%) carry this label, but they bring 73.8% of revenue and include 78 of the 100 best sellers |
 
-The SQL views keep these names. The Excel and Power BI dashboards now use plainer labels: "Bought more than sold", "Sold ÷ bought" and "Margin after freight & excise". Some of the images below were taken before this change and still show the old ones.
+The SQL views keep these names. The Excel and Power BI dashboards now use plainer labels: "Bought more than sold", "Sold ÷ bought" and "Margin after freight & excise".
 
 ### A finding I withdrew
 
@@ -147,7 +147,7 @@ The raw dataset was purchased via Topmate and is not redistributed here, out of 
 <details>
 <summary><b>Excel dashboard: Vendor Analysis</b> (click to open)</summary>
 
-The workbook `Excel Analysis/Vendor_Summary.xlsx` also has pages for the executive summary, risk, pricing, demand forecast and ad hoc questions.
+The workbook `Excel Analysis/Vendor_Summary.xlsx` also has pages for the [executive summary](Screenshots/Executive_Summary_Excel.png), [risk](Screenshots/Risk_Dashboard_Excel.png), [pricing](Screenshots/Pricing_Excel.png), the demand forecast and ad hoc questions.
 
 ![Excel Vendor Analysis](Screenshots/Vendor_Analysis_Excel.png)
 
