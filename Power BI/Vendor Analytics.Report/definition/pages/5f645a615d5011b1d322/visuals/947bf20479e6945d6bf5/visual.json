@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Logistics and Cost Measures.Net Margin After All Costs %",
-              "nativeQueryRef": "Net margin after all costs",
-              "displayName": "Net margin after all costs"
+              "nativeQueryRef": "Margin after freight & excise",
+              "displayName": "Margin after freight & excise"
             }
           ]
         }
@@ -248,7 +248,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'KPI: Net margin after all costs'"
+                  "Value": "'KPI: Margin after freight & excise'"
                 }
               }
             }

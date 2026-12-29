@@ -87,8 +87,8 @@
                 }
               },
               "queryRef": "vw_PortfolioHealth.StockTurnover",
-              "nativeQueryRef": "Stock turnover",
-              "displayName": "Stock turnover"
+              "nativeQueryRef": "Sold ÷ bought",
+              "displayName": "Sold ÷ bought"
             }
           ]
         }
@@ -411,7 +411,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Dead-stock-risk SKUs (turnover < 1) that are at risk, loss-making or profitable but slow'"
+                  "Value": "'SKUs bought more than sold (sold ÷ bought < 1): at risk, loss-making or profitable but slow'"
                 }
               }
             },

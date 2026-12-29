@@ -102,8 +102,8 @@
                 }
               },
               "queryRef": "vw_PortfolioHealth.StockTurnover",
-              "nativeQueryRef": "Stock turnover",
-              "displayName": "Stock turnover"
+              "nativeQueryRef": "Sold ÷ bought",
+              "displayName": "Sold ÷ bought"
             }
           ]
         }

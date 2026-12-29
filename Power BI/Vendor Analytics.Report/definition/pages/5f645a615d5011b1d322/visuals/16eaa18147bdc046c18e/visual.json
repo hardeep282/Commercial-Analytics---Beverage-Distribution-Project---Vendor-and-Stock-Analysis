@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Everything here is filtered to the vendor you drilled through from. The SKU table lists dead-stock-risk products that are at risk, loss-making or profitable but slow.",
+                    "value": "Everything here is filtered to the vendor you drilled through from. The SKU table lists SKUs bought more than sold: at risk, loss-making or profitable but slow.",
                     "textStyle": {
                       "fontSize": "8pt",
                       "color": "#1F2D3D"

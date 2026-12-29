@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Logistics and Cost Measures.Avg Net Margin After All Costs %",
-              "nativeQueryRef": "Avg vendor net margin (revenue >= $10K)",
-              "displayName": "Avg vendor net margin (revenue >= $10K)"
+              "nativeQueryRef": "Avg margin after freight & excise (≥$10K)",
+              "displayName": "Avg margin after freight & excise (≥$10K)"
             }
           ]
         }
@@ -248,7 +248,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'KPI: Avg vendor net margin (revenue >= $10K)'"
+                  "Value": "'KPI: Average margin after freight and excise, vendors with revenue of at least $10K'"
                 }
               }
             }

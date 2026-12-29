@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Commercial_Measures.Dead Stock Rate %",
-              "nativeQueryRef": "Dead stock rate (turnover < 1)",
-              "displayName": "Dead stock rate (turnover < 1)"
+              "nativeQueryRef": "SKUs bought more than sold",
+              "displayName": "SKUs bought more than sold"
             }
           ]
         }
@@ -248,7 +248,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'KPI: Dead stock rate (turnover < 1)'"
+                  "Value": "'KPI: SKUs bought more than sold'"
                 }
               }
             }
