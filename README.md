@@ -29,13 +29,13 @@ End-to-end commercial analytics project on a drinks business with about 80 store
 
 The data has purchases and sales for 2024, but no opening or closing stock count. Three measures need care because of that:
 
-| Name in the SQL and dashboards | What it measures | What it is not |
+| Name in the SQL views | What it measures | What it is not |
 |---|---|---|
 | `GrossProfit` | Sales minus **purchases** of the year | Sales minus the cost of the goods sold. A product bought in bulk looks worse than it is, and one selling old stock looks better |
 | `StockTurnover` | Bottles sold ÷ bottles bought (sell-through) | Inventory turnover, which needs average stock |
 | `Dead Stock Risk` | Sold fewer bottles than were bought in 2024 | Dead stock. 6,334 SKUs (60.4%) carry this label, but they bring 73.8% of revenue and include 78 of the 100 best sellers |
 
-The dashboards and screenshots still use the original labels. "Net margin" there means the margin after product, freight and excise.
+The SQL views keep these names. The Excel and Power BI dashboards now use plainer labels: "Bought more than sold", "Sold ÷ bought" and "Margin after freight & excise". Some of the images below were taken before this change and still show the old ones.
 
 ### A finding I withdrew
 
@@ -118,7 +118,7 @@ The raw dataset was purchased via Topmate and is not redistributed here, out of 
 |---|---|---|
 | Executive Summary | How is the portfolio performing? | Revenue, gross profit, blended margin, vendors, top-10 share; top 15 vendors coloured by margin health; margin mix; Pareto bands |
 | Commercial Deep Dive | Which vendors drive revenue and margin? | Freight, excise, average margin after freight and excise, leakage %; Pareto curve; controllable vs excise leakage by tier; revenue vs margin scatter; vendor scorecard |
-| Risk Dashboard | Where is profit leaking and which stock is at risk? | Total and controllable leakage, loss-making rate, share of SKUs bought faster than sold (labelled "dead stock"); top 10 vendors by controllable leakage; SKU health; severity; loss-making products |
+| Risk Dashboard | Where is profit leaking and which stock is at risk? | Total and controllable leakage, loss-making rate, share of SKUs bought more than sold; top 10 vendors by controllable leakage; SKU health; severity; loss-making products |
 | Vendor Detail (drillthrough) | What does one vendor look like? | Rank, tier, band and severity; revenue share, margins, controllable leakage; health mix; SKUs needing action |
 
 **Interactivity:** left navigation rail, slicers synced across pages (vendor, revenue tier, Pareto band), a Clear filters button, drillthrough to Vendor Detail by right-click or the *Open vendor detail* button, cross-filtering, tooltips, and rule-based colour (margin and severity thresholds defined as DAX measures).
@@ -127,36 +127,31 @@ The raw dataset was purchased via Topmate and is not redistributed here, out of 
 
 ## Dashboards
 
-**Power BI — Executive Summary**
+**Power BI: Executive Summary**
 ![Power BI Executive Summary](Screenshots/PowerBI_Executive_Summary.png)
 
-**Power BI — Commercial Deep Dive**
+**Power BI: Commercial Deep Dive**
 ![Power BI Commercial Deep Dive](Screenshots/PowerBI_Commercial_Deep_Dive.png)
 
-**Power BI — Risk Dashboard**
+<details>
+<summary><b>More Power BI pages: Risk Dashboard and Vendor Detail</b> (click to open)</summary>
+
+**Risk Dashboard**
 ![Power BI Risk Dashboard](Screenshots/PowerBI_Risk_Dashboard.png)
 
-**Power BI — Vendor Detail (drillthrough, Martignetti)**
+**Vendor Detail (drillthrough, Martignetti)**
 ![Power BI Vendor Detail](Screenshots/PowerBI_Vendor_Detail.png)
 
+</details>
 
-**Excel — Executive Summary**
-![Excel Executive Summary](Screenshots/Executive_Summary_Excel.png)
+<details>
+<summary><b>Excel dashboard: Vendor Analysis</b> (click to open)</summary>
 
-**Excel — Vendor Analysis**
+The workbook `Excel Analysis/Vendor_Summary.xlsx` also has pages for the executive summary, risk, pricing, demand forecast and ad hoc questions.
+
 ![Excel Vendor Analysis](Screenshots/Vendor_Analysis_Excel.png)
 
-**Excel — Risk Dashboard**
-![Excel Risk Dashboard](Screenshots/Risk_Dashboard_Excel.png)
-
-**Excel — Pricing and Margin Analysis**
-![Excel Pricing and Margin Analysis](Screenshots/Pricing_Excel.png)
-
-**Excel — Demand Forecast** (best out-of-sample method is the 6-month moving average; the ETS figures are an in-sample fit, see [Forecast Accuracy](#forecast-accuracy))
-![Excel Demand Forecast](Screenshots/Demand_Forecast_Excel.png)
-
-**Excel — 2025 Forecast Table and 2024 Fit by Month**
-![Excel Forecast Detail](Screenshots/Forecast_Detail_Excel.png)
+</details>
 
 ## Forecast Accuracy
 
